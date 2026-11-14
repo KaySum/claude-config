@@ -15,4 +15,8 @@
 /skills/synced/
 /skills/.trash/
 
+# Own mods (hooks-module plugins), loaded via CLAUDE_CODE_PLUGIN_DIRS.
+!/mods/
+!/mods/**
+
 .DS_Store

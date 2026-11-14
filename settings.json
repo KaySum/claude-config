@@ -2,6 +2,7 @@
   "cleanupPeriodDays": 7,
   "env": {
     "CLAUDE_CODE_ENABLE_TELEMETRY": "0",
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/.claude/mods/hide-email",
     "CLAUDE_CODE_TMUX_TRUECOLOR": "1",
     "EDITOR": "nvim"
   },
