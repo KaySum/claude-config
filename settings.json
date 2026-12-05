@@ -16,5 +16,8 @@
   },
   "effortLevel": "high",
   "theme": "auto",
-  "remoteControlAtStartup": false
+  "remoteControlAtStartup": false,
+  "attribution": {
+    "sessionUrl": false
+  }
 }
